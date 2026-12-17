@@ -136,6 +136,7 @@ The handout names the following open-source tools and platforms in its course ob
 
 ## Repository guide
 
+- **[MOOC certificates](./MOOCS/README.md)** for the three Cisco Networking Academy course records.
 - **[Open the 24-skill index](./Skill/README.md)** for weekly summaries, evidence status, and links.
 - Each **Week NN** folder contains its README and any available handout, script, capture, measurement, or supporting image.
 - Existing READMEs report what the files actually show. A listed measurement is not treated as verified unless the submitted material supports it.
