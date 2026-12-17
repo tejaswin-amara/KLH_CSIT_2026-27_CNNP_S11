@@ -1,9 +1,9 @@
 <div align="center">
 
-# Week 23 / 24 · Skill session 23
+# Week 23 / 24 · Playout Buffer, E-Model, and Media Bandwidth
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO6-REAL-TIME%2C_MULTICAST_AND_QoS-0377ff?style=flat-square)](../README.md)
+[![Outcome](https://img.shields.io/badge/CO6-REAL_TIME-0377ff?style=flat-square)](../README.md)
 [![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>23 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO6</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO6 · REAL TIME</td>
     <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
   </tr>
@@ -39,6 +39,7 @@ B --> E["End-to-end delay budget"]
 D --> E
 E --> F["E-model quality estimate"]
 ```
+
 ## 🧠 Learning focus
 
 - Delay and jitter in real-time media streams.
@@ -94,11 +95,5 @@ E --> F["E-model quality estimate"]
 ---
 
 <div align="center">
-  <sub>[← Week 22](../Week 22/README.md) · [All 24 skills](../README.md) · [Week 24 →](../Week 24/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 22](../Week 22/README.md) · [All 24 skills](../README.md) · [Course overview](../../README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 22](../Week%2022/README.md) · [All 24 skills](../README.md) · [Week 24 →](../Week%2024/README.md) · <strong>25CS2208E</strong></sub>
 </div>

@@ -1,9 +1,9 @@
 <div align="center">
 
-# Week 18 / 24 · Skill session 18
+# Week 18 / 24 · VLAN, Spanning Tree, LACP, and Physical Media
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO4-BELOW_THE_IP_ADDRESS-0377ff?style=flat-square)](../README.md)
+[![Outcome](https://img.shields.io/badge/CO4-LINK_LAYER-0377ff?style=flat-square)](../README.md)
 [![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>18 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4 · LINK LAYER</td>
     <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
   </tr>
@@ -38,6 +38,7 @@ B --> C["STP loop-free tree"]
 C --> D["LACP bundle"]
 D --> E["Physical link budget and counters"]
 ```
+
 ## 🧠 Learning focus
 
 - VLAN separation and access-port membership.
@@ -83,11 +84,5 @@ D --> E["Physical link budget and counters"]
 ---
 
 <div align="center">
-  <sub>[← Week 17](../Week 17/README.md) · [All 24 skills](../README.md) · [Week 19 →](../Week 19/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 17](../Week 17/README.md) · [All 24 skills](../README.md) · [Week 19 →](../Week 19/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 17](../Week%2017/README.md) · [All 24 skills](../README.md) · [Week 19 →](../Week%2019/README.md) · <strong>25CS2208E</strong></sub>
 </div>

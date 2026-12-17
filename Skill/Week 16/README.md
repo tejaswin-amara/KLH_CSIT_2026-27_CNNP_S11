@@ -1,9 +1,9 @@
 <div align="center">
 
-# Week 16 / 24 · Skill session 16
+# Week 16 / 24 · Convergence Budget, NAT, and Overlay MTU
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO3-ADDRESSING_AND_ROUTING-0377ff?style=flat-square)](../README.md)
+[![Outcome](https://img.shields.io/badge/CO4-LINK_LAYER-0377ff?style=flat-square)](../README.md)
 [![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>16 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO3</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4 · LINK LAYER</td>
     <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
   </tr>
@@ -39,6 +39,7 @@ C --> D["NAT translation state"]
 D --> E["Tunnel encapsulation overhead"]
 E --> F["Inner MTU and PMTU test"]
 ```
+
 ## 🧠 Learning focus
 
 - Routing convergence after a link or next-hop failure.
@@ -93,11 +94,5 @@ The broader CO3 course context includes OSPF convergence and a dual-uplink desig
 ---
 
 <div align="center">
-  <sub>[← Week 15](../Week 15/README.md) · [All 24 skills](../README.md) · [Week 17 →](../Week 17/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 15](../Week 15/README.md) · [All 24 skills](../README.md) · [Week 17 →](../Week 17/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 15](../Week%2015/README.md) · [All 24 skills](../README.md) · [Week 17 →](../Week%2017/README.md) · <strong>25CS2208E</strong></sub>
 </div>

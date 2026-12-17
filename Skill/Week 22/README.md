@@ -1,9 +1,9 @@
 <div align="center">
 
-# Week 22 / 24 · Skill session 22
+# Week 22 / 24 · Filtering, Token Bucket, and Tunnel Overhead
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO5-RUNNING_WHAT_YOU_BUILT-0377ff?style=flat-square)](../README.md)
+[![Outcome](https://img.shields.io/badge/CO5-OPERATIONS-0377ff?style=flat-square)](../README.md)
 [![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>22 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO5</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO5 · OPERATIONS</td>
     <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
   </tr>
@@ -40,6 +40,7 @@ E --> F["Rate and burst"]
 G["Tunnel headers"] --> H["Inner MTU"]
 H --> I["Boundary and fault tests"]
 ```
+
 ## 🧠 Learning focus
 
 - Packet-filtering rules and ordered policy evaluation.
@@ -88,11 +89,5 @@ The broader CO5 course outcome emphasizes falsifiable hypotheses, evidence-based
 ---
 
 <div align="center">
-  <sub>[← Week 21](../Week 21/README.md) · [All 24 skills](../README.md) · [Week 23 →](../Week 23/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 21](../Week 21/README.md) · [All 24 skills](../README.md) · [Course overview](../../README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 21](../Week%2021/README.md) · [All 24 skills](../README.md) · [Week 23 →](../Week%2023/README.md) · <strong>25CS2208E</strong></sub>
 </div>

@@ -1,9 +1,9 @@
 <div align="center">
 
-# Week 19 / 24 · Skill session 19
+# Week 19 / 24 · RF Link Budget, MCS Ladder, and CSMA Airtime Analysis
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO4-BELOW_THE_IP_ADDRESS-0377ff?style=flat-square)](../README.md)
+[![Outcome](https://img.shields.io/badge/CO4-LINK_LAYER-0377ff?style=flat-square)](../README.md)
 [![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>19 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4 · LINK LAYER</td>
     <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
   </tr>
@@ -39,6 +39,7 @@ C --> D["SNR"]
 D --> E["MCS selection"]
 E --> F["Airtime and goodput"]
 ```
+
 ## 🧠 Learning focus
 
 ### RF link budget
@@ -100,11 +101,5 @@ E --> F["Airtime and goodput"]
 ---
 
 <div align="center">
-  <sub>[← Week 18](../Week 18/README.md) · [All 24 skills](../README.md) · [Week 20 →](../Week 20/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 18](../Week 18/README.md) · [All 24 skills](../README.md) · [Week 20 →](../Week 20/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 18](../Week%2018/README.md) · [All 24 skills](../README.md) · [Week 20 →](../Week%2020/README.md) · <strong>25CS2208E</strong></sub>
 </div>

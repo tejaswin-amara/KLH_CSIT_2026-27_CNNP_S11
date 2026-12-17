@@ -1,9 +1,9 @@
 <div align="center">
 
-# Week 20 / 24 · Skill session 20
+# Week 20 / 24 · Channel Planning, Airtime Fairness, and Constrained Links
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO4-BELOW_THE_IP_ADDRESS-0377ff?style=flat-square)](../README.md)
+[![Outcome](https://img.shields.io/badge/CO4-LINK_LAYER-0377ff?style=flat-square)](../README.md)
 [![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>20 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4 · LINK LAYER</td>
     <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
   </tr>
@@ -39,6 +39,7 @@ C --> D["Airtime fairness"]
 D --> E["Constrained link"]
 E --> F["Throughput and latency"]
 ```
+
 ## 🧠 Learning focus
 
 - Channel selection and reuse across nearby wireless cells.
@@ -84,11 +85,5 @@ The wider CO4 syllabus also covers frequency bands, roaming, Wi-Fi 6/7, and cons
 ---
 
 <div align="center">
-  <sub>[← Week 19](../Week 19/README.md) · [All 24 skills](../README.md) · [Week 21 →](../Week 21/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 19](../Week 19/README.md) · [All 24 skills](../README.md) · [Week 21 →](../Week 21/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 19](../Week%2019/README.md) · [All 24 skills](../README.md) · [Week 21 →](../Week%2021/README.md) · <strong>25CS2208E</strong></sub>
 </div>

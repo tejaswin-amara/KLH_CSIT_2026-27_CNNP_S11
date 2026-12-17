@@ -1,10 +1,10 @@
 <div align="center">
 
-# Week 09 / 24 · Skill session 9
+# Week 09 / 24 · TCP State Machine, Sequence Numbers, and Reassembler
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
-[![State](https://img.shields.io/badge/VALIDATION_INCOMPLETE-222b30?style=flat-square)](#evidence-state)
+[![Outcome](https://img.shields.io/badge/CO2-THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/VALIDATION_INCOMPLETE-d97706?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>09 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2 · THE STACK</td>
     <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>VALIDATION INCOMPLETE</td>
   </tr>
@@ -38,6 +38,7 @@ B --> C["Order buffered ranges"]
 C --> D["Wait for missing bytes"]
 D --> E["Emit contiguous stream"]
 ```
+
 ## Concepts and implementation outline
 
 ### TCP state transitions
@@ -87,11 +88,5 @@ No standalone Python implementation, test module, original payload file, or PCAP
 ---
 
 <div align="center">
-  <sub>[← Week 08](../Week 08/README.md) · [All 24 skills](../README.md) · [Week 10 →](../Week 10/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 08](../Week 08/README.md) · [All 24 skills](../README.md) · [Week 10 →](../Week 10/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 08](../Week%2008/README.md) · [All 24 skills](../README.md) · [Week 10 →](../Week%2010/README.md) · <strong>25CS2208E</strong></sub>
 </div>

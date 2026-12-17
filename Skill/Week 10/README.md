@@ -1,10 +1,10 @@
 <div align="center">
 
-# Week 10 / 24 · Skill session 10
+# Week 10 / 24 · RTO Estimation and Loss Recovery
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
-[![State](https://img.shields.io/badge/VALIDATION_INCOMPLETE-222b30?style=flat-square)](#evidence-state)
+[![Outcome](https://img.shields.io/badge/CO2-THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/VALIDATION_INCOMPLETE-d97706?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>10 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2 · THE STACK</td>
     <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>VALIDATION INCOMPLETE</td>
   </tr>
@@ -39,6 +39,7 @@ C --> D["Timeout and backoff"]
 A --> E["Duplicate ACKs"]
 E --> F["Fast retransmit and recovery"]
 ```
+
 ## ⏱️ RTO estimator
 
 The submitted Python example maintains smoothed RTT (SRTT), RTT variation (RTTVAR), and the retransmission timeout (RTO). It uses the following parameters:
@@ -95,11 +96,5 @@ No standalone Python source, pytest suite, network-emulation script, or PCAP fil
 ---
 
 <div align="center">
-  <sub>[← Week 09](../Week 09/README.md) · [All 24 skills](../README.md) · [Week 11 →](../Week 11/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 09](../Week 09/README.md) · [All 24 skills](../README.md) · [Week 11 →](../Week 11/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 09](../Week%2009/README.md) · [All 24 skills](../README.md) · [Week 11 →](../Week%2011/README.md) · <strong>25CS2208E</strong></sub>
 </div>

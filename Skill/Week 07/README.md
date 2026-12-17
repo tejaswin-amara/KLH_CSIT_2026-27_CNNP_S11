@@ -1,10 +1,10 @@
 <div align="center">
 
-# Week 07 / 24 · Skill session 7
+# Week 07 / 24 · I/O Model Comparison and Memory Budget Analysis
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
-[![State](https://img.shields.io/badge/MEASUREMENTS_PRESENT-222b30?style=flat-square)](#evidence-state)
+[![Outcome](https://img.shields.io/badge/CO2-THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/MEASUREMENTS_PRESENT-08872b?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>07 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2 · THE STACK</td>
     <td align="center" width="25%"><strong>FILES</strong><br/>9 files</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>MEASUREMENTS PRESENT</td>
   </tr>
@@ -42,6 +42,7 @@ C --> F
 D --> F
 E --> F
 ```
+
 ## ⚙️ Models and workload
 
 The submitted runs compare:
@@ -93,11 +94,5 @@ The CSV files are the preferred source for recalculating metrics. When comparing
 ---
 
 <div align="center">
-  <sub>[← Week 06](../Week 06/README.md) · [All 24 skills](../README.md) · [Week 08 →](../Week 08/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 06](../Week 06/README.md) · [All 24 skills](../README.md) · [Week 08 →](../Week 08/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 06](../Week%2006/README.md) · [All 24 skills](../README.md) · [Week 08 →](../Week%2008/README.md) · <strong>25CS2208E</strong></sub>
 </div>

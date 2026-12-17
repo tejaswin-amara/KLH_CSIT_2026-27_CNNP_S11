@@ -1,10 +1,10 @@
 <div align="center">
 
-# Week 01 / 24 · Skill session 1
+# Week 01 / 24 · Encapsulation Builder
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO1-THE_NETWORK_AS_A_MEASURED_SYSTEM-0377ff?style=flat-square)](../README.md)
-[![State](https://img.shields.io/badge/ARTIFACTS_PRESENT-222b30?style=flat-square)](#evidence-state)
+[![Outcome](https://img.shields.io/badge/CO1-MEASURE-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/FILES_PRESENT-08872b?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
@@ -13,9 +13,9 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>01 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1 · MEASURE</td>
     <td align="center" width="25%"><strong>FILES</strong><br/>3 files</td>
-    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>ARTIFACTS PRESENT</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>FILES PRESENT</td>
   </tr>
 </table>
 
@@ -38,6 +38,7 @@ B --> C["IP header"]
 C --> D["Ethernet header"]
 D --> E["Frame on wire"]
 ```
+
 ## 🧠 Concepts
 
 - Encapsulation and protocol data units across Layers 2–4.
@@ -95,11 +96,5 @@ Be able to identify the protocol stack in a captured frame, locate the relevant 
 ---
 
 <div align="center">
-  <sub>[← Course overview](../../README.md) · [All 24 skills](../README.md) · [Week 02 →](../Week 02/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Course overview](../../README.md) · [All 24 skills](../README.md) · [Week 02 →](../Week 02/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Course overview](../../README.md) · [All 24 skills](../README.md) · [Week 02 →](../Week%2002/README.md) · <strong>25CS2208E</strong></sub>
 </div>

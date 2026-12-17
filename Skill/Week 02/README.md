@@ -1,10 +1,10 @@
 <div align="center">
 
-# Week 02 / 24 · undefined
+# Week 02 / 24 · Three-Point Capture
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
 [![Outcome](https://img.shields.io/badge/CO1-MEASURE-0377ff?style=flat-square)](../README.md)
-[![State](https://img.shields.io/badge/CAPTURES_PRESENT-222b30?style=flat-square)](#evidence-state)
+[![State](https://img.shields.io/badge/CAPTURES_PRESENT-08872b?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>02 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1 · MEASURE</td>
     <td align="center" width="25%"><strong>FILES</strong><br/>4 files</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>CAPTURES PRESENT</td>
   </tr>
@@ -35,6 +35,7 @@ Build a small routed Linux topology and capture the same traffic at three observ
 flowchart LR
 A["Host 1 / cap1"] --> B["Router / cap2"] --> C["Host 2 / cap3"]
 ```
+
 ## 🗺️ Topology
 
 ```
@@ -90,12 +91,6 @@ A routed packet's TTL is decremented by the router. The three captures make it p
 ## 🧹 Cleanup
 
 Delete only the namespaces created for this experiment after stopping capture processes. Check namespace names before deleting them so that unrelated lab environments are not affected.
-
----
-
-<div align="center">
-  <sub>[← Week 01](../Week 01/README.md) · [All 24 skills](../README.md) · [Week 03 →](../Week 03/README.md) · <strong>25CS2208E</strong></sub>
-</div>
 
 ---
 

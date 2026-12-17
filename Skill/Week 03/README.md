@@ -1,10 +1,10 @@
 <div align="center">
 
-# Week 03 / 24 · Skill session 3
+# Week 03 / 24 · Queueing Curve, Little’s Law, and Buffer Analysis
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO1-THE_NETWORK_AS_A_MEASURED_SYSTEM-0377ff?style=flat-square)](../README.md)
-[![State](https://img.shields.io/badge/PARTIAL_VALIDATION-222b30?style=flat-square)](#evidence-state)
+[![Outcome](https://img.shields.io/badge/CO1-MEASURE-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/PARTIAL_VALIDATION-d97706?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>03 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1 · MEASURE</td>
     <td align="center" width="25%"><strong>FILES</strong><br/>5 files</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>PARTIAL VALIDATION</td>
   </tr>
@@ -39,6 +39,7 @@ C --> D["Receiver"]
 B --> E["Queue delay and backlog"]
 C --> F["Drops and goodput"]
 ```
+
 ## 🗺️ Topology and bottleneck
 
 The included script creates three namespaces (sender, router, receiver), connects them with veth pairs, assigns IPv4 addresses, enables forwarding, and applies a token-bucket filter to router interface eth1.
@@ -100,11 +101,5 @@ It creates fixed namespace and interface names. If those names already exist, in
 ---
 
 <div align="center">
-  <sub>[← Week 02](../Week 02/README.md) · [All 24 skills](../README.md) · [Week 04 →](../Week 04/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 02](../Week 02/README.md) · [All 24 skills](../README.md) · [Week 04 →](../Week 04/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 02](../Week%2002/README.md) · [All 24 skills](../README.md) · [Week 04 →](../Week%2004/README.md) · <strong>25CS2208E</strong></sub>
 </div>

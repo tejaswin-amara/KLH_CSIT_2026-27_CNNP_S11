@@ -1,10 +1,10 @@
 <div align="center">
 
-# Week 05 / 24 · Skill session 5
+# Week 05 / 24 · Socket Walkthrough, Backlog, and HTTP Framing
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
-[![State](https://img.shields.io/badge/HANDOUT_PRESENT-222b30?style=flat-square)](#evidence-state)
+[![Outcome](https://img.shields.io/badge/CO1-MEASURE-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/HANDOUT_PRESENT-0377ff?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>05 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1 · MEASURE</td>
     <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>HANDOUT PRESENT</td>
   </tr>
@@ -39,6 +39,7 @@ C --> D["Socket handler"]
 D --> E["HTTP request framing"]
 E --> F["HTTP response"]
 ```
+
 ## Socket and backlog experiment
 
 The handout builds a client/server veth topology using the 192.168.10.0/24 network. A Python TCP server listens on 192.168.10.1:8080 with:
@@ -76,11 +77,5 @@ The Python server and DNS probe appear as code in the PDF transcript; separate .
 ---
 
 <div align="center">
-  <sub>[← Week 04](../Week 04/README.md) · [All 24 skills](../README.md) · [Week 06 →](../Week 06/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 04](../Week 04/README.md) · [All 24 skills](../README.md) · [Week 06 →](../Week 06/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 04](../Week%2004/README.md) · [All 24 skills](../README.md) · [Week 06 →](../Week%2006/README.md) · <strong>25CS2208E</strong></sub>
 </div>

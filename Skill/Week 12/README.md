@@ -1,9 +1,9 @@
 <div align="center">
 
-# Week 12 / 24 · Skill session 12
+# Week 12 / 24 · Mathis Model and TLS
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
+[![Outcome](https://img.shields.io/badge/CO2-THE_STACK-0377ff?style=flat-square)](../README.md)
 [![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>12 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2 · THE STACK</td>
     <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
   </tr>
@@ -39,6 +39,7 @@ D["TLS client"] --> E["Handshake"]
 E --> F["Verify certificate and hostname"]
 F --> G["ALPN and encrypted channel"]
 ```
+
 ## 🧠 Learning focus
 
 ### TCP throughput prediction
@@ -99,11 +100,5 @@ F --> G["ALPN and encrypted channel"]
 ---
 
 <div align="center">
-  <sub>[← Week 11](../Week 11/README.md) · [All 24 skills](../README.md) · [Week 13 →](../Week 13/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 11](../Week 11/README.md) · [All 24 skills](../README.md) · [Week 13 →](../Week 13/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 11](../Week%2011/README.md) · [All 24 skills](../README.md) · [Week 13 →](../Week%2013/README.md) · <strong>25CS2208E</strong></sub>
 </div>

@@ -1,10 +1,10 @@
 <div align="center">
 
-# Week 04 / 24 · Skill session 4
+# Week 04 / 24 · Percentiles, Bandwidth-Delay Product (BDP), and Buffer Analysis
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/CO1-THE_NETWORK_AS_A_MEASURED_SYSTEM-0377ff?style=flat-square)](../README.md)
-[![State](https://img.shields.io/badge/HANDOUT_AND_METRICS-222b30?style=flat-square)](#evidence-state)
+[![Outcome](https://img.shields.io/badge/CO1-MEASURE-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/HANDOUT_AND_METRICS-0377ff?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
@@ -13,7 +13,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="20%"><strong>SESSION</strong><br/><code>04 / 24</code></td>
-    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1</td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1 · MEASURE</td>
     <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
     <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>HANDOUT AND METRICS</td>
   </tr>
@@ -38,6 +38,7 @@ B["RTT samples"] --> D["P50 / P90 / P95 / P99"]
 D --> C
 C --> E["Bytes in flight"]
 ```
+
 ## Lab setup
 
 The handout creates two Linux network namespaces connected by a veth pair:
@@ -94,11 +95,5 @@ No PCAP files or standalone percentile script are stored in this folder; the han
 ---
 
 <div align="center">
-  <sub>[← Week 03](../Week 03/README.md) · [All 24 skills](../README.md) · [Week 05 →](../Week 05/README.md) · <strong>25CS2208E</strong></sub>
-</div>
-
----
-
-<div align="center">
-  <sub>[← Week 03](../Week 03/README.md) · [All 24 skills](../README.md) · [Week 05 →](../Week 05/README.md) · <strong>25CS2208E</strong></sub>
+  <sub>[← Week 03](../Week%2003/README.md) · [All 24 skills](../README.md) · [Week 05 →](../Week%2005/README.md) · <strong>25CS2208E</strong></sub>
 </div>
