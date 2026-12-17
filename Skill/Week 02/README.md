@@ -1,91 +1,64 @@
-# Week 2 — Skill 2: Three-Point Capture
+# Week 02 — Three-Point Capture
 
-**Name:** Tejaswin Amara · **Roll No.:** `2520090104` · [← Back to Repository Root](../../README.md)
+**Course:** Computer Networks and Network Programming (25CS2208E)  
+**Skill:** Three-Point Capture
 
----
+## Objective
 
-## 1. Objective
+Build a small routed Linux topology and capture the same traffic at three observation points. Compare packet visibility, IP TTL, delay, and TCP behavior as traffic crosses the router.
 
-Construct an isolated three-namespace Linux topology (`host1` — `router` — `host2`), emulate WAN latency and loss (`20ms` delay, `1%` packet loss) via `tc netem`, capture packets simultaneously at three vantage points, and analyze IP TTL decrement, hop-by-hop RTT, and TCP retransmissions.
+## Topology
 
----
-
-## 2. Network Topology
-
-```text
-+-------------------+                  +------------------------------------+                  +-------------------+
-|       host1       |  10.0.1.0/30     |               router               |  10.0.2.0/30     |       host2       |
-|  10.0.1.1/30      |<---------------->| 10.0.1.2/30            10.0.2.1/30 |<---------------->|  10.0.2.2/30      |
-|    (veth-h1)      |                  |  (veth-r1)              (veth-r2)  |                  |    (veth-h2)      |
-+-------------------+                  +------------------------------------+                  +-------------------+
-        ^                                       ^         [netem: 20ms, 1% loss]                       ^
-        |                                       |                                                      |
-   [cap1.pcap]                             [cap2.pcap]                                            [cap3.pcap]
+```
+host1                         router                         host2
+10.0.1.1/30  ---  10.0.1.2/30 | 10.0.2.1/30  ---  10.0.2.2/30
+ veth-h1              veth-r1 | veth-r2              veth-h2
+ capture: cap1.pcap       cap2.pcap                  cap3.pcap
 ```
 
----
+The handout creates three network namespaces (host1, router, host2), connects them with two veth pairs, enables IPv4 forwarding on the router, and adds static routes between the two /30 networks.
 
-## 3. Execution Workflow
+## Experiment
 
-```bash
-# 1. Create namespaces and veth pairs
-sudo ip netns add host1 && sudo ip netns add router && sudo ip netns add host2
-sudo ip link add veth-h1 type veth peer name veth-r1
-sudo ip link add veth-r2 type veth peer name veth-h2
-sudo ip link set veth-h1 netns host1
-sudo ip link set veth-r1 netns router && sudo ip link set veth-r2 netns router
-sudo ip link set veth-h2 netns host2
+1. Create the namespaces and veth pairs.
+2. Assign the addresses shown above and configure routes.
+3. Verify host1-to-host2 reachability.
+4. Apply a 20 ms delay and 1% packet-loss impairment to the router egress using `tc netem`.
+5. Capture traffic at host1, the router, and host2.
+6. Transfer data over TCP using netcat on port 1234.
+7. Compare TTL values and use Wireshark/TShark to inspect retransmissions and duplicate ACKs.
+8. Use MTR to compare hop-by-hop latency.
 
-# 2. Assign /30 IPv4 addresses, enable forwarding, and add static routes
-sudo ip netns exec host1 ip addr add 10.0.1.1/30 dev veth-h1 && sudo ip netns exec host1 ip link set veth-h1 up
-sudo ip netns exec router ip addr add 10.0.1.2/30 dev veth-r1 && sudo ip netns exec router ip addr add 10.0.2.1/30 dev veth-r2
-sudo ip netns exec router ip link set veth-r1 up && sudo ip netns exec router ip link set veth-r2 up
-sudo ip netns exec host2 ip addr add 10.0.2.2/30 dev veth-h2 && sudo ip netns exec host2 ip link set veth-h2 up
-sudo ip netns exec router sysctl -w net.ipv4.ip_forward=1
-sudo ip netns exec host1 ip route add 10.0.2.0/30 via 10.0.1.2
-sudo ip netns exec host2 ip route add 10.0.1.0/30 via 10.0.2.1
+## Recorded observations
 
-# 3. Apply 20ms delay and 1% loss on router egress (veth-r2)
-sudo ip netns exec router tc qdisc add dev veth-r2 root netem delay 20ms loss 1%
+| Measurement | Handout observation |
+|---|---|
+| Baseline ping | Host2 replies with TTL 63, consistent with one routed hop |
+| Baseline packet loss | 0% |
+| Router egress impairment | 20 ms delay and 1% configured loss |
+| Capture counters | 13 packets at host1, 13 at router, and 14 at host2 in the shown run |
+| MTR to router | Approximately 0.1 ms average RTT |
+| MTR to host2 | Approximately 20.3 ms average RTT |
+| TCP inspection | Wireshark shows retransmission and duplicate-ACK evidence on port 1234 |
 
-# 4. Simultaneous 3-point capture & Netcat TCP message transfer on port 1234
-sudo ip netns exec host1 tshark -i veth-h1 -w /tmp/cap1.pcap &
-sudo ip netns exec router tshark -i veth-r1 -w /tmp/cap2.pcap &
-sudo ip netns exec host2 tshark -i veth-h2 -w /tmp/cap3.pcap &
-sudo ip netns exec host2 nc -l 1234 &
-sudo ip netns exec host1 nc 10.0.2.2 1234
-```
+A routed packet's TTL is decremented by the router. The three captures make it possible to distinguish the packet as observed before forwarding, at the router, and after forwarding.
 
----
+## Files
 
-## 4. Observation Tables
+| File | Description |
+|---|---|
+| [CNNP_Skill2.pdf](./CNNP_Skill2.pdf) | Handout, topology setup, commands, observations, and analysis |
+| [cap1.pcap](./cap1.pcap) | Capture at host1 |
+| [cap2.pcap](./cap2.pcap) | Capture at the router |
+| [cap3.pcap](./cap3.pcap) | Capture at host2 |
 
-### Connectivity, Latency & Capture Summary
+## Analysis prompts
 
-| Metric | Observed Result |
-| --- | --- |
-| **Baseline Ping (`host1` → `host2`)** | `TTL = 63` (1 router hop), RTT `min/avg/max = 0.043/0.048/0.052 ms`, `0%` loss |
-| **Traffic Control (`veth-r2`)** | `qdisc netem` configured with `delay 20ms loss 1%` |
-| **Capture Sizes & Packet Counts** | `cap1.pcap`: `13` pkts (`1.7K`) · `cap2.pcap`: `13` pkts (`1.7K`) · `cap3.pcap`: `14` pkts (`1.7K`) |
-| **`mtr` Hop 1 (`10.0.1.2` — Router)** | Avg RTT: `0.1 ms` · Packet Loss: `0.0%` |
-| **`mtr` Hop 2 (`10.0.2.2` — `host2`)** | Avg RTT: `20.3 ms` (reflects `20ms` `netem` egress delay) · Packet Loss: `0.0%` |
-| **Wireshark TCP Trace (`tcp.port == 1234`)** | ~`20.5 ms` SYN/SYN-ACK RTT; `TCP Retransmission` & `TCP Dup ACK` observed under `1%` loss |
+- Which packets are visible at all three capture points?
+- Where does the TTL change, and why?
+- How does the configured egress delay appear in the MTR results?
+- What retransmission/duplicate-ACK patterns are visible in the TCP trace?
 
-### IP TTL Distribution Across Vantage Points (`sort | uniq -c`)
+## Cleanup
 
-| Capture File | Vantage Point | Interface | Observed TTL Counts | Routing Behavior |
-| --- | --- | --- | --- | --- |
-| `cap1.pcap` | `host1` | `veth-h1` | `4` pkts @ `TTL = 64`, `3` pkts @ `TTL = 63` | Outbound frames originate at `64`; return ACKs arrive decremented to `63`. |
-| `cap2.pcap` | `router` | `veth-r1` | `4` pkts @ `TTL = 64`, `3` pkts @ `TTL = 63` | Ingress from `host1` is `64` prior to forwarding; return traffic is `63`. |
-| `cap3.pcap` | `host2` | `veth-h2` | `4` pkts @ `TTL = 63`, `3` pkts @ `TTL = 64` | Frames from `host1` arrive decremented to `63`; `host2` replies originate at `64`. |
-
----
-
-## 5. Folder Artifacts
-
-| File | Type | Size |
-| --- | --- | --- |
-| [`CNNP_Skill2.pdf`](./CNNP_Skill2.pdf) | PDF | 3,961,040 bytes |
-| [`cap1.pcap`](./cap1.pcap) | Packet capture — host1 | 2,104 bytes |
-| [`cap2.pcap`](./cap2.pcap) | Packet capture — router | 2,104 bytes |
-| [`cap3.pcap`](./cap3.pcap) | Packet capture — host2 | 2,332 bytes |
+Delete only the namespaces created for this experiment after stopping capture processes. Check namespace names before deleting them so that unrelated lab environments are not affected.
