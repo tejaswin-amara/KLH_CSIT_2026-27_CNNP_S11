@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 05 · Socket Walkthrough, Backlog, and HTTP Framing
+# Week 05 / 24 · Skill session 5
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/HANDOUT_PRESENT-0377ff?style=flat-square)](#repository-status)
-
-<sub>Being the Stack · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/HANDOUT_PRESENT-222b30?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>05 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>HANDOUT PRESENT</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · HANDOUT PRESENT:** The PDF contains the socket/backlog exercise and additional DNS-resolution and web-load timing material.
+> **Evidence state:** The PDF contains the socket/backlog exercise and additional DNS-resolution and web-load timing material.
 
 ---
 
@@ -24,6 +29,16 @@
 
 Explore TCP socket setup and the listen backlog, observe the effect of delaying accept(), and exchange simple HTTP requests between isolated client and server namespaces. The supplied handout also contains DNS-resolution and web-load timing experiments; see the cross-lab note below.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["Client SYN"] --> B["Listen backlog"]
+B --> C["Delayed accept"]
+C --> D["Socket handler"]
+D --> E["HTTP request framing"]
+E --> F["HTTP response"]
+```
 ## Socket and backlog experiment
 
 The handout builds a client/server veth topology using the 192.168.10.0/24 network. A Python TCP server listens on 192.168.10.1:8080 with:
@@ -57,6 +72,12 @@ The supplied syllabus separates Skill 5 (socket/backlog/HTTP framing) from Skill
 | [Skill 5.pdf](./Skill%205.pdf) | Socket backlog experiment, concurrent clients, DNS queries, TTL observations, and curl timing output |
 
 The Python server and DNS probe appear as code in the PDF transcript; separate .py source files and packet captures are not present in this folder.
+
+---
+
+<div align="center">
+  <sub>[← Week 04](../Week 04/README.md) · [All 24 skills](../README.md) · [Week 06 →](../Week 06/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 04 · Percentiles, Bandwidth-Delay Product, and Buffer Analysis
+# Week 04 / 24 · Skill session 4
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO1-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/HANDOUT_PRESENT-0377ff?style=flat-square)](#repository-status)
-
-<sub>The Network as a Measured System · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO1-THE_NETWORK_AS_A_MEASURED_SYSTEM-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/HANDOUT_AND_METRICS-222b30?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>04 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1</td>
+    <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>HANDOUT AND METRICS</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · HANDOUT PRESENT:** The PDF contains throughput and latency-percentile measurements. It does not record one definitive numerical BDP result.
+> **Evidence state:** The handout contains throughput and latency-percentile results. It does not provide one definitive numerical BDP result.
 
 ---
 
@@ -24,6 +29,15 @@
 
 Establish a repeatable network baseline, measure TCP bandwidth and ICMP latency, and use latency percentiles to describe the distribution rather than relying only on an average. The skill also introduces the bandwidth-delay product as a way to reason about the amount of data that can be in flight.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["TCP throughput"] --> C["BDP estimate"]
+B["RTT samples"] --> D["P50 / P90 / P95 / P99"]
+D --> C
+C --> E["Bytes in flight"]
+```
 ## Lab setup
 
 The handout creates two Linux network namespaces connected by a veth pair:
@@ -76,6 +90,12 @@ Use a bandwidth and RTT measured for the same path and direction, and keep units
 | [CNNP SKILL 4.pdf](./CNNP%20SKILL%204.pdf) | Full handout, namespace setup, iPerf3 output, RTT measurements, and capture workflow |
 
 No PCAP files or standalone percentile script are stored in this folder; the handout contains the commands and captured output.
+
+---
+
+<div align="center">
+  <sub>[← Week 03](../Week 03/README.md) · [All 24 skills](../README.md) · [Week 05 →](../Week 05/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

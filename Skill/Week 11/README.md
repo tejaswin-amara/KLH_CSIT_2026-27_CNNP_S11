@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 11 · Slow Start, AIMD Convergence, and Buffer Sizing
+# Week 11 / 24 · Skill session 11
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
-
-<sub>Being the Stack · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>11 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 11 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+> **Evidence state:** This is a syllabus-based preparation scaffold. The Week 11 handout, implementation, configuration, packet capture, and measured results have not yet been added to this folder.
 
 ---
 
@@ -24,6 +29,16 @@
 
 Analyze TCP slow start and AIMD congestion control, observe congestion-window convergence, and evaluate buffer-sizing effects.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["New TCP flow"] --> B["Slow start"]
+B --> C["ssthresh"]
+C --> D["AIMD congestion avoidance"]
+D --> E["Loss signal and cwnd reduction"]
+E --> F["Buffer delay and goodput"]
+```
 ## 🧠 Learning focus
 
 - TCP congestion window (cwnd) and slow-start threshold (ssthresh).
@@ -72,6 +87,12 @@ Analyze TCP slow start and AIMD congestion control, observe congestion-window co
 - [ ] Results include units, test duration, and the workload used.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. The Week 11 lab handout, scripts, captures, and measured results have not yet been added.
+
+---
+
+<div align="center">
+  <sub>[← Week 10](../Week 10/README.md) · [All 24 skills](../README.md) · [Week 12 →](../Week 12/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

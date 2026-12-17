@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 19 · RF Link Budget, MCS Ladder, and CSMA Airtime Analysis
+# Week 19 / 24 · Skill session 19
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO4-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
-
-<sub>Below the IP Address · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO4-BELOW_THE_IP_ADDRESS-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>19 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4</td>
+    <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 19 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+> **Evidence state:** This is a syllabus-based preparation scaffold. The Week 19 handout, implementation, configuration, packet capture, and measured results have not yet been added to this folder.
 
 ---
 
@@ -24,6 +29,16 @@
 
 Calculate wireless RF link budgets, examine Modulation and Coding Scheme (MCS) rates, and analyze channel access and airtime utilization.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["Transmit power and antenna gains"] --> B["Path and cable losses"]
+B --> C["Received signal and link margin"]
+C --> D["SNR"]
+D --> E["MCS selection"]
+E --> F["Airtime and goodput"]
+```
 ## 🧠 Learning focus
 
 ### RF link budget
@@ -81,6 +96,12 @@ Calculate wireless RF link budgets, examine Modulation and Coding Scheme (MCS) r
 - [ ] Airtime is distinguished from raw PHY rate and application goodput.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. No Week 19 RF measurements, calculations, wireless captures, or results have been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 18](../Week 18/README.md) · [All 24 skills](../README.md) · [Week 20 →](../Week 20/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 10 · RTO Estimation and Loss Recovery
+# Week 10 / 24 · Skill session 10
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/VALIDATION_INCOMPLETE-d97706?style=flat-square)](#repository-status)
-
-<sub>Being the Stack · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/VALIDATION_INCOMPLETE-222b30?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>10 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>VALIDATION INCOMPLETE</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · VALIDATION INCOMPLETE:** The handout describes RTO and loss-recovery logic, but the namespace/capture steps fail and the expected PCAP is not present.
+> **Evidence state:** The handout describes RTO and loss-recovery logic, but the namespace/capture steps fail and the expected PCAP is not present.
 
 ---
 
@@ -24,6 +29,16 @@
 
 Study TCP retransmission timeout estimation and recovery from packet loss. The handout outlines an RTT estimator, exponential timeout backoff, duplicate-ACK detection, fast retransmit, and NewReno-style recovery.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["RTT sample"] --> B["SRTT and RTTVAR"]
+B --> C["Calculate RTO"]
+C --> D["Timeout and backoff"]
+A --> E["Duplicate ACKs"]
+E --> F["Fast retransmit and recovery"]
+```
 ## ⏱️ RTO estimator
 
 The submitted Python example maintains smoothed RTT (SRTT), RTT variation (RTTVAR), and the retransmission timeout (RTO). It uses the following parameters:
@@ -76,6 +91,12 @@ The transcript shows the packet-capture command failing because the specified ne
 | [SKILL 10.pdf](./SKILL%2010.pdf) | Handout with RTO estimation, ACK/loss-recovery fragments, and attempted capture analysis |
 
 No standalone Python source, pytest suite, network-emulation script, or PCAP file is stored in this folder.
+
+---
+
+<div align="center">
+  <sub>[← Week 09](../Week 09/README.md) · [All 24 skills](../README.md) · [Week 11 →](../Week 11/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

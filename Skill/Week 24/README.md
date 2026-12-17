@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 24 · Queue Disciplines, Multicast, and PTP
+# Week 24 / 24 · Skill session 24
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO6-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
-
-<sub>Predictability · Real-Time, Multicast & QoS · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO6-REAL-TIME%2C_MULTICAST_AND_QoS-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>24 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO6</td>
+    <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 24 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+> **Evidence state:** This is a syllabus-based preparation scaffold. The Week 24 handout, implementation, configuration, packet capture, and measured results have not yet been added to this folder.
 
 ---
 
@@ -24,6 +29,18 @@
 
 Configure and compare queue disciplines, implement multicast communication, examine Precision Time Protocol (PTP) synchronization, and rehearse the real-time performance validation gate.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["Traffic classes"] --> B["Queue discipline and DiffServ"]
+B --> C["p50 / p99 under contention"]
+D["Multicast sender"] --> E["Group membership"]
+F["PTP grandmaster"] --> G["Clock synchronization"]
+C --> H["Real-time validation gate"]
+E --> H
+G --> H
+```
 ## 🧠 Learning focus
 
 ### Queue disciplines and QoS
@@ -95,4 +112,10 @@ The course handout describes the final performance evaluation in terms of p50/p9
 
 <div align="center">
   <sub>[← Week 23](../Week%2023/README.md) · [All 24 skills](../README.md) · <strong>25CS2208E</strong></sub>
+</div>
+
+---
+
+<div align="center">
+  <sub>[← Week 23](../Week 23/README.md) · [All 24 skills](../README.md) · [Course overview](../../README.md) · <strong>25CS2208E</strong></sub>
 </div>

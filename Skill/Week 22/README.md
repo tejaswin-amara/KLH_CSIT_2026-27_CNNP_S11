@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 22 · Filtering, Token Bucket, and Tunnel Overhead
+# Week 22 / 24 · Skill session 22
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO5-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
-
-<sub>Running What You Built · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO5-RUNNING_WHAT_YOU_BUILT-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>22 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO5</td>
+    <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 22 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+> **Evidence state:** This is a syllabus-based preparation scaffold. The Week 22 handout, implementation, configuration, packet capture, and measured results have not yet been added to this folder.
 
 ---
 
@@ -24,6 +29,17 @@
 
 Configure and analyze packet-filtering policies, implement token-bucket rate limiting, evaluate tunnel overhead, and troubleshoot the remaining injected network faults.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["Packet"] --> B["Ordered ACL rules"]
+B --> C["Allow or deny"]
+D["Traffic"] --> E["Token bucket"]
+E --> F["Rate and burst"]
+G["Tunnel headers"] --> H["Inner MTU"]
+H --> I["Boundary and fault tests"]
+```
 ## 🧠 Learning focus
 
 - Packet-filtering rules and ordered policy evaluation.
@@ -73,4 +89,10 @@ The broader CO5 course outcome emphasizes falsifiable hypotheses, evidence-based
 
 <div align="center">
   <sub>[← Week 21](../Week 21/README.md) · [All 24 skills](../README.md) · [Week 23 →](../Week 23/README.md) · <strong>25CS2208E</strong></sub>
+</div>
+
+---
+
+<div align="center">
+  <sub>[← Week 21](../Week 21/README.md) · [All 24 skills](../README.md) · [Course overview](../../README.md) · <strong>25CS2208E</strong></sub>
 </div>

@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 09 · TCP State Machine, Sequence Numbers, and Reassembler
+# Week 09 / 24 · Skill session 9
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/VALIDATION_INCOMPLETE-d97706?style=flat-square)](#repository-status)
-
-<sub>Being the Stack · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/VALIDATION_INCOMPLETE-222b30?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>09 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>VALIDATION INCOMPLETE</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · VALIDATION INCOMPLETE:** The handout describes the reassembler tests and capture comparison, but the transcript contains command/shell errors and the referenced capture is not stored here.
+> **Evidence state:** The handout describes reassembly tests and capture comparison, but the transcript contains command errors and the referenced capture is not stored here.
 
 ---
 
@@ -24,6 +29,15 @@
 
 Inspect TCP connection teardown states and design a bounded byte-stream reassembler that can handle out-of-order segments, duplicates, overlaps, and the TCP sequence-number space. The handout also describes a packet-capture-based comparison against the byte stream sent by an application.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["TCP segment and sequence"] --> B["Unwrap sequence space"]
+B --> C["Order buffered ranges"]
+C --> D["Wait for missing bytes"]
+D --> E["Emit contiguous stream"]
+```
 ## Concepts and implementation outline
 
 ### TCP state transitions
@@ -69,6 +83,12 @@ The handout transcript contains Python fragments entered into a shell and shows 
 | [SKILL 9.pdf](./SKILL%209.pdf) | Handout with TCP state observations, reassembly logic, impairment commands, and attempted validation |
 
 No standalone Python implementation, test module, original payload file, or PCAP capture is stored in this folder.
+
+---
+
+<div align="center">
+  <sub>[← Week 08](../Week 08/README.md) · [All 24 skills](../README.md) · [Week 10 →](../Week 10/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

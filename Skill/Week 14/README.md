@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 14 · DHCP Configuration and Troubleshooting
+# Week 14 / 24 · Skill session 14
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO3-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
-
-<sub>Addressing, Routing & Internetworking · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO3-ADDRESSING_AND_ROUTING-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>14 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO3</td>
+    <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 14 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+> **Evidence state:** This is a syllabus-based preparation scaffold. The Week 14 handout, implementation, configuration, packet capture, and measured results have not yet been added to this folder.
 
 ---
 
@@ -24,6 +29,16 @@
 
 Configure DHCP services using the given network topology and troubleshoot an injected fault in which a client fails to obtain an IP address.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["DHCPDISCOVER"] --> B["DHCPOFFER"]
+B --> C["DHCPREQUEST"]
+C --> D["DHCPACK"]
+D --> E["Lease, gateway and DNS"]
+F["Relay / VLAN / scope fault"] -.-> B
+```
 ## 🧠 Learning focus
 
 - DHCP client/server roles and the lease process.
@@ -72,6 +87,12 @@ Configure DHCP services using the given network topology and troubleshoot an inj
 - [ ] The fix is verified with a fresh lease and connectivity tests.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. The Week 14 topology, server configuration, injected fault, captures, and results have not yet been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 13](../Week 13/README.md) · [All 24 skills](../README.md) · [Week 15 →](../Week 15/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

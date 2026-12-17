@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 01 · Encapsulation Builder
+# Week 01 / 24 · Skill session 1
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO1-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/FILES_PRESENT-08872b?style=flat-square)](#repository-status)
-
-<sub>The Network as a Measured System · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO1-THE_NETWORK_AS_A_MEASURED_SYSTEM-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/ARTIFACTS_PRESENT-222b30?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>01 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO1</td>
+    <td align="center" width="25%"><strong>FILES</strong><br/>3 files</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>ARTIFACTS PRESENT</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · FILES PRESENT:** The folder contains two PDFs and a saved PCAPNG. The handout's attempted live-capture command failed; the saved capture is treated as separate evidence.
+> **Evidence state:** The folder contains two PDFs and a saved PCAPNG. The handout's attempted live-capture command failed; the saved capture is separate evidence.
 
 ---
 
@@ -24,6 +29,15 @@
 
 Inspect packet headers across the protocol stack and understand how encapsulation adds overhead to application data. The exercise uses live traffic and saved captures to identify Ethernet, IP, and transport-layer fields and compare TCP, UDP, and ICMP traffic.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["Application data"] --> B["TCP or UDP header"]
+B --> C["IP header"]
+C --> D["Ethernet header"]
+D --> E["Frame on wire"]
+```
 ## 🧠 Concepts
 
 - Encapsulation and protocol data units across Layers 2–4.
@@ -77,6 +91,12 @@ The handout records an interface-selection/capture attempt that failed with a pe
 ## ✅ Expected outcome
 
 Be able to identify the protocol stack in a captured frame, locate the relevant headers, distinguish TCP/UDP/ICMP traffic, and explain how header bytes reduce the fraction of a frame available for application payload.
+
+---
+
+<div align="center">
+  <sub>[← Course overview](../../README.md) · [All 24 skills](../README.md) · [Week 02 →](../Week 02/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

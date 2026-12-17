@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 08 · Level-Triggered and Edge-Triggered I/O, and Backpressure
+# Week 08 / 24 · Skill session 8
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/VALIDATION_INCOMPLETE-d97706?style=flat-square)](#repository-status)
-
-<sub>Being the Stack · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/VALIDATION_INCOMPLETE-222b30?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>08 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>FILES</strong><br/>1 file</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>VALIDATION INCOMPLETE</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · VALIDATION INCOMPLETE:** The handout contains implementation fragments and diagnostic attempts, but the server executable is missing and a successful build/test run is not evidenced.
+> **Evidence state:** The handout contains implementation fragments and diagnostic attempts, but the server executable is missing and a successful build/test run is not evidenced.
 
 ---
 
@@ -24,6 +29,16 @@
 
 Understand the difference between level-triggered (LT) and edge-triggered (ET) readiness notification with Linux epoll. Examine non-blocking sockets, correct event draining, and backpressure so a slow consumer does not cause unbounded queued output or stalled connections.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["Readiness event"] --> B["Non-blocking I/O"]
+B --> C["Drain until EAGAIN"]
+C --> D["Bounded output queue"]
+D --> E["High watermark: pause input"]
+E --> F["Low watermark: resume input"]
+```
 ## Concepts shown in the handout
 
 - Registering file descriptors with epoll using EPOLLIN and EPOLLET.
@@ -56,6 +71,12 @@ The PDF contains implementation snippets and diagnostic commands, but the execut
 | [SKILL 8.pdf](./SKILL%208.pdf) | Handout, code fragments, failure reproduction, and diagnostic transcript |
 
 No source file, compiled server executable, test harness, or packet capture is stored in this folder.
+
+---
+
+<div align="center">
+  <sub>[← Week 07](../Week 07/README.md) · [All 24 skills](../README.md) · [Week 09 →](../Week 09/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

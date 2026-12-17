@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 07 · I/O Model Comparison and Memory Budget Analysis
+# Week 07 / 24 · Skill session 7
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/MEASUREMENTS_PRESENT-08872b?style=flat-square)](#repository-status)
-
-<sub>Being the Stack · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO2-BEING_THE_STACK-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/MEASUREMENTS_PRESENT-222b30?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>07 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO2</td>
+    <td align="center" width="25%"><strong>FILES</strong><br/>9 files</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>MEASUREMENTS PRESENT</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · MEASUREMENTS PRESENT:** The folder contains the PDF, three run logs, three CSV files, a three-run summary, and a supporting image. The averages are workload-specific.
+> **Evidence state:** The folder contains a PDF, three run logs, three CSV files, a three-run summary, and a supporting image. Results are specific to the recorded workload.
 
 ---
 
@@ -24,6 +29,19 @@
 
 Compare four TCP server concurrency models under the same echo workload and evaluate throughput, latency, CPU cost, process/thread count, and memory consumption as the number of concurrent connections increases.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["Same echo workload"] --> B["fork"]
+A --> C["Thread per connection"]
+A --> D["select"]
+A --> E["epoll"]
+B --> F["Memory / CPU / P99"]
+C --> F
+D --> F
+E --> F
+```
 ## ⚙️ Models and workload
 
 The submitted runs compare:
@@ -71,6 +89,12 @@ At 500 connections, the three-run average shows select with the highest throughp
 ## 📈 Reproduction and interpretation
 
 The CSV files are the preferred source for recalculating metrics. When comparing models, keep the workload, connection count, machine conditions, and measurement method fixed. PSS is used in the report as the fairer process-memory comparison when memory pages are shared.
+
+---
+
+<div align="center">
+  <sub>[← Week 06](../Week 06/README.md) · [All 24 skills](../README.md) · [Week 08 →](../Week 08/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 

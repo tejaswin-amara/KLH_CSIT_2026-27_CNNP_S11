@@ -1,22 +1,27 @@
 <div align="center">
 
-# Week 18 · VLAN, Spanning Tree, LACP, and Physical Media
+# Week 18 / 24 · Skill session 18
 
 [![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
-[![Outcome](https://img.shields.io/badge/OUTCOME-CO4-0377ff?style=flat-square)](../README.md)
-[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
-
-<sub>Below the IP Address · 2026–2027 Even Semester</sub>
+[![Outcome](https://img.shields.io/badge/CO4-BELOW_THE_IP_ADDRESS-0377ff?style=flat-square)](../README.md)
+[![State](https://img.shields.io/badge/README_SCAFFOLD-8534f3?style=flat-square)](#evidence-state)
 
 [All 24 skills](../README.md) · [Course overview](../../README.md)
 
 </div>
 
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>SESSION</strong><br/><code>18 / 24</code></td>
+    <td align="center" width="25%"><strong>COURSE OUTCOME</strong><br/>CO4</td>
+    <td align="center" width="25%"><strong>LAB FILES</strong><br/>0 uploaded</td>
+    <td align="center" width="30%"><strong>REPOSITORY STATE</strong><br/>Preparation scaffold</td>
+  </tr>
+</table>
 
-<a id="repository-status"></a>
+<a id="evidence-state"></a>
 > [!NOTE]
-> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 18 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+> **Evidence state:** This is a syllabus-based preparation scaffold. The Week 18 handout, implementation, configuration, packet capture, and measured results have not yet been added to this folder.
 
 ---
 
@@ -24,6 +29,15 @@
 
 Configure VLANs, spanning tree, and Link Aggregation Control Protocol (LACP), examine physical media characteristics, and diagnose silent network faults.
 
+## Session map
+
+```mermaid
+flowchart LR
+A["Access VLANs"] --> B["802.1Q trunks"]
+B --> C["STP loop-free tree"]
+C --> D["LACP bundle"]
+D --> E["Physical link budget and counters"]
+```
 ## 🧠 Learning focus
 
 - VLAN separation and access-port membership.
@@ -65,6 +79,12 @@ Configure VLANs, spanning tree, and Link Aggregation Control Protocol (LACP), ex
 - [ ] The injected fault is diagnosed and verified without unrelated changes.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. The Week 18 topology, switch configuration, link tests, and results have not yet been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 17](../Week 17/README.md) · [All 24 skills](../README.md) · [Week 19 →](../Week 19/README.md) · <strong>25CS2208E</strong></sub>
+</div>
 
 ---
 
