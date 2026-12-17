@@ -1,13 +1,30 @@
-# Week 02 — Three-Point Capture
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Skill:** Three-Point Capture
+# Week 02 · Three-Point Capture
 
-## Objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO1-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/CAPTURES_PRESENT-08872b?style=flat-square)](#repository-status)
+
+<sub>The Network as a Measured System · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · CAPTURES PRESENT:** The handout and three PCAP captures are present. The numerical observations below describe the submitted run, not universal network baselines.
+
+---
+
+## 🎯 Objective
 
 Build a small routed Linux topology and capture the same traffic at three observation points. Compare packet visibility, IP TTL, delay, and TCP behavior as traffic crosses the router.
 
-## Topology
+## 🗺️ Topology
 
 ```
 host1                         router                         host2
@@ -18,7 +35,7 @@ host1                         router                         host2
 
 The handout creates three network namespaces (host1, router, host2), connects them with two veth pairs, enables IPv4 forwarding on the router, and adds static routes between the two /30 networks.
 
-## Experiment
+## 🧪 Experiment
 
 1. Create the namespaces and veth pairs.
 2. Assign the addresses shown above and configure routes.
@@ -29,7 +46,7 @@ The handout creates three network namespaces (host1, router, host2), connects th
 7. Compare TTL values and use Wireshark/TShark to inspect retransmissions and duplicate ACKs.
 8. Use MTR to compare hop-by-hop latency.
 
-## Recorded observations
+## 📊 Recorded observations
 
 | Measurement | Handout observation |
 |---|---|
@@ -43,7 +60,7 @@ The handout creates three network namespaces (host1, router, host2), connects th
 
 A routed packet's TTL is decremented by the router. The three captures make it possible to distinguish the packet as observed before forwarding, at the router, and after forwarding.
 
-## Files
+## 📁 Files
 
 | File | Description |
 |---|---|
@@ -59,6 +76,12 @@ A routed packet's TTL is decremented by the router. The three captures make it p
 - How does the configured egress delay appear in the MTR results?
 - What retransmission/duplicate-ACK patterns are visible in the TCP trace?
 
-## Cleanup
+## 🧹 Cleanup
 
 Delete only the namespaces created for this experiment after stopping capture processes. Check namespace names before deleting them so that unrelated lab environments are not affected.
+
+---
+
+<div align="center">
+  <sub>[← Week 01](../Week 01/README.md) · [All 24 skills](../README.md) · [Week 03 →](../Week 03/README.md) · <strong>25CS2208E</strong></sub>
+</div>

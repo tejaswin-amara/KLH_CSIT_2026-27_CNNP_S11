@@ -1,13 +1,30 @@
-# Week 22 — Filtering, Token Bucket, and Tunnel Overhead
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO5 — Running What You Built
+# Week 22 · Filtering, Token Bucket, and Tunnel Overhead
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO5-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Running What You Built · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 22 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Configure and analyze packet-filtering policies, implement token-bucket rate limiting, evaluate tunnel overhead, and troubleshoot the remaining injected network faults.
 
-## Learning focus
+## 🧠 Learning focus
 
 - Packet-filtering rules and ordered policy evaluation.
 - Stateful firewall behavior and connection tracking.
@@ -20,7 +37,7 @@ Configure and analyze packet-filtering policies, implement token-bucket rate lim
 
 The broader CO5 course outcome emphasizes falsifiable hypotheses, evidence-based fault isolation, one-change fixes, rollback, and verification. Use that process for the injected faults in this skill.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Document the topology, interfaces, trusted/untrusted zones, and expected traffic flows.
 2. Write the required filtering policy as an explicit rule table before applying it.
@@ -41,7 +58,7 @@ The broader CO5 course outcome emphasizes falsifiable hypotheses, evidence-based
 - Tunnel overhead calculation and MTU-boundary tests.
 - Fault log with hypotheses, evidence, fix, rollback, and verification.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] Required traffic is allowed and prohibited traffic is denied.
 - [ ] Rule order and stateful behavior are explained.
@@ -51,3 +68,9 @@ The broader CO5 course outcome emphasizes falsifiable hypotheses, evidence-based
 - [ ] Service is re-tested after the fix and rollback is documented.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. No Week 22 filtering rules, rate-limiting configuration, tunnel setup, fault evidence, or results have been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 21](../Week 21/README.md) · [All 24 skills](../README.md) · [Week 23 →](../Week 23/README.md) · <strong>25CS2208E</strong></sub>
+</div>

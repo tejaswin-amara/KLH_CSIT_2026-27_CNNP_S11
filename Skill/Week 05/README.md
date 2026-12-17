@@ -1,9 +1,26 @@
-# Week 05 — Socket Walkthrough, Backlog, and HTTP Framing
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Syllabus skill:** Socket Walkthrough, Backlog, and HTTP Framing
+# Week 05 · Socket Walkthrough, Backlog, and HTTP Framing
 
-## Objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/HANDOUT_PRESENT-0377ff?style=flat-square)](#repository-status)
+
+<sub>Being the Stack · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · HANDOUT PRESENT:** The PDF contains the socket/backlog exercise and additional DNS-resolution and web-load timing material.
+
+---
+
+## 🎯 Objective
 
 Explore TCP socket setup and the listen backlog, observe the effect of delaying accept(), and exchange simple HTTP requests between isolated client and server namespaces. The supplied handout also contains DNS-resolution and web-load timing experiments; see the cross-lab note below.
 
@@ -33,10 +50,16 @@ Example curl timings in the handout vary between runs (including total times aro
 
 The supplied syllabus separates Skill 5 (socket/backlog/HTTP framing) from Skill 6 (DNS resolution/web-page load). The current Week 05 PDF contains both backlog work and DNS/web-load measurements, while the one-page PDF stored in Week 06 contains HTTP framing output. The files are left in their current folders; this README records the actual contents rather than silently relabelling them.
 
-## Files
+## 📁 Files
 
 | File | Description |
 |---|---|
 | [Skill 5.pdf](./Skill%205.pdf) | Socket backlog experiment, concurrent clients, DNS queries, TTL observations, and curl timing output |
 
 The Python server and DNS probe appear as code in the PDF transcript; separate .py source files and packet captures are not present in this folder.
+
+---
+
+<div align="center">
+  <sub>[← Week 04](../Week 04/README.md) · [All 24 skills](../README.md) · [Week 06 →](../Week 06/README.md) · <strong>25CS2208E</strong></sub>
+</div>

@@ -1,9 +1,26 @@
-# Week 09 — TCP State Machine, Sequence Numbers, and Reassembler
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Skill:** TCP State Machine, Sequence Numbers, and Reassembler
+# Week 09 · TCP State Machine, Sequence Numbers, and Reassembler
 
-## Objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/VALIDATION_INCOMPLETE-d97706?style=flat-square)](#repository-status)
+
+<sub>Being the Stack · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · VALIDATION INCOMPLETE:** The handout describes the reassembler tests and capture comparison, but the transcript contains command/shell errors and the referenced capture is not stored here.
+
+---
+
+## 🎯 Objective
 
 Inspect TCP connection teardown states and design a bounded byte-stream reassembler that can handle out-of-order segments, duplicates, overlaps, and the TCP sequence-number space. The handout also describes a packet-capture-based comparison against the byte stream sent by an application.
 
@@ -41,14 +58,20 @@ The PDF describes a randomized reassembly test with shuffled segments, duplicate
 4. Reassemble the observed TCP payload.
 5. Compare SHA-256 hashes of the reassembled stream and the original file.
 
-## Validation status
+## 🚧 Validation status
 
 The handout transcript contains Python fragments entered into a shell and shows syntax/command errors. It also shows the packet-analysis stage referring to a capture path that is not included in this folder. The randomized assertions and packet-capture hash comparison should therefore be treated as intended validation steps, not confirmed successful results.
 
-## Files
+## 📁 Files
 
 | File | Description |
 |---|---|
 | [SKILL 9.pdf](./SKILL%209.pdf) | Handout with TCP state observations, reassembly logic, impairment commands, and attempted validation |
 
 No standalone Python implementation, test module, original payload file, or PCAP capture is stored in this folder.
+
+---
+
+<div align="center">
+  <sub>[← Week 08](../Week 08/README.md) · [All 24 skills](../README.md) · [Week 10 →](../Week 10/README.md) · <strong>25CS2208E</strong></sub>
+</div>

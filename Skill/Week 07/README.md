@@ -1,13 +1,30 @@
-# Week 07 — I/O Model Comparison and Memory Budget Analysis
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Skill:** I/O Model Comparison and Memory Budget Analysis
+# Week 07 · I/O Model Comparison and Memory Budget Analysis
 
-## Objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/MEASUREMENTS_PRESENT-08872b?style=flat-square)](#repository-status)
+
+<sub>Being the Stack · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · MEASUREMENTS PRESENT:** The folder contains the PDF, three run logs, three CSV files, a three-run summary, and a supporting image. The averages are workload-specific.
+
+---
+
+## 🎯 Objective
 
 Compare four TCP server concurrency models under the same echo workload and evaluate throughput, latency, CPU cost, process/thread count, and memory consumption as the number of concurrent connections increases.
 
-## Models and workload
+## ⚙️ Models and workload
 
 The submitted runs compare:
 
@@ -18,7 +35,7 @@ The submitted runs compare:
 
 The workload uses 100 64-byte echo operations per connection, a 50 ms think time, and connection counts of 50, 200, and 500. Three runs are included, with averages reported separately.
 
-## Three-run averages
+## 📊 Three-run averages
 
 | Connections | Model | PSS (MB) | Throughput (req/s) | P99 latency (ms) | CPU (ms/req) |
 |---:|---|---:|---:|---:|---:|
@@ -37,7 +54,7 @@ The workload uses 100 64-byte echo operations per connection, a 50 ms think time
 
 At 500 connections, the three-run average shows select with the highest throughput in this specific workload, while epoll has the lowest reported CPU time per request. Fork uses substantially more PSS than the other models. The results should be interpreted across all metrics rather than selecting a model from throughput alone.
 
-## Files
+## 📁 Files
 
 | File | Description |
 |---|---|
@@ -51,6 +68,12 @@ At 500 connections, the three-run average shows select with the highest throughp
 | [results_run3.csv](./results_run3.csv) | Machine-readable metrics from run 3 |
 | [image_2026-12-11_092810851.png](./image_2026-12-11_092810851.png) | Supporting run image |
 
-## Reproduction and interpretation
+## 📈 Reproduction and interpretation
 
 The CSV files are the preferred source for recalculating metrics. When comparing models, keep the workload, connection count, machine conditions, and measurement method fixed. PSS is used in the report as the fairer process-memory comparison when memory pages are shared.
+
+---
+
+<div align="center">
+  <sub>[← Week 06](../Week 06/README.md) · [All 24 skills](../README.md) · [Week 08 →](../Week 08/README.md) · <strong>25CS2208E</strong></sub>
+</div>

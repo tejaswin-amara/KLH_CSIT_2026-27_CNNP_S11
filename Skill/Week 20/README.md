@@ -1,13 +1,30 @@
-# Week 20 — Channel Planning, Airtime Fairness, and Constrained Links
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO4 — Below the IP Address
+# Week 20 · Channel Planning, Airtime Fairness, and Constrained Links
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO4-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Below the IP Address · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 20 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Develop wireless channel plans, evaluate airtime fairness, and analyze performance limitations in bandwidth-constrained links.
 
-## Learning focus
+## 🧠 Learning focus
 
 - Channel selection and reuse across nearby wireless cells.
 - Channel width, overlap, co-channel contention, and adjacent-channel interference.
@@ -19,7 +36,7 @@ Develop wireless channel plans, evaluate airtime fairness, and analyze performan
 
 The wider CO4 syllabus also covers frequency bands, roaming, Wi-Fi 6/7, and constrained links. Include these topics where the assigned exercise requires them.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Map the available access points, channels, channel widths, client locations, and expected coverage areas.
 2. Propose a channel plan that reduces avoidable overlap and co-channel contention.
@@ -39,7 +56,7 @@ The wider CO4 syllabus also covers frequency bands, roaming, Wi-Fi 6/7, and cons
 - Airtime-fairness comparison.
 - Constrained-link configuration and results.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] Channel choices are documented for each access point.
 - [ ] Airtime is measured rather than inferred from PHY rate alone.
@@ -48,3 +65,9 @@ The wider CO4 syllabus also covers frequency bands, roaming, Wi-Fi 6/7, and cons
 - [ ] Results include both throughput and latency effects.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. No Week 20 channel plan, wireless measurements, simulation, or results have been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 19](../Week 19/README.md) · [All 24 skills](../README.md) · [Week 21 →](../Week 21/README.md) · <strong>25CS2208E</strong></sub>
+</div>

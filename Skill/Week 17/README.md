@@ -1,13 +1,30 @@
-# Week 17 — CRC and Broadcast-Storm Analysis
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO4 — Below the IP Address
+# Week 17 · CRC and Broadcast-Storm Analysis
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO4-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Below the IP Address · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 17 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Implement and analyze CRC-based error detection and investigate Layer 2 loops and broadcast storms.
 
-## Learning focus
+## 🧠 Learning focus
 
 ### Cyclic Redundancy Check
 
@@ -24,7 +41,7 @@ Implement and analyze CRC-based error detection and investigate Layer 2 loops an
 - Identify symptoms such as rising broadcast rates, MAC-table instability, and saturated links.
 - Relate loop prevention to spanning-tree behavior, which is configured in more detail in Week 18.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Implement CRC generation and verification using the generator polynomial specified by the task.
 2. Test known input vectors and record the remainder.
@@ -34,11 +51,11 @@ Implement and analyze CRC-based error detection and investigate Layer 2 loops an
 6. Identify the loop symptoms and record the evidence before making a corrective change.
 7. Apply the lab's loop-prevention or topology correction and verify that traffic levels return to normal.
 
-## Safety
+## ⚠️ Safety
 
 Do not create a Layer 2 loop on a production, campus, or shared network. Any storm-generation exercise must use the isolated lab topology authorized by the instructor.
 
-## Expected evidence to add
+## 📁 Expected evidence to add
 
 - CRC implementation/source and test vectors.
 - Generator polynomial and worked calculation.
@@ -47,7 +64,7 @@ Do not create a Layer 2 loop on a production, campus, or shared network. Any sto
 - Packet capture or broadcast-rate measurements.
 - Before/after evidence of loop containment.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] CRC output matches the chosen test vectors.
 - [ ] A deliberately corrupted test frame is detected.
@@ -56,3 +73,9 @@ Do not create a Layer 2 loop on a production, campus, or shared network. Any sto
 - [ ] Post-fix counters and captures show recovery.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. No Week 17 implementation, topology, packet capture, or results have been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 16](../Week 16/README.md) · [All 24 skills](../README.md) · [Week 18 →](../Week 18/README.md) · <strong>25CS2208E</strong></sub>
+</div>

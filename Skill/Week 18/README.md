@@ -1,13 +1,30 @@
-# Week 18 — VLAN, Spanning Tree, LACP, and Physical Media
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO4 — Below the IP Address
+# Week 18 · VLAN, Spanning Tree, LACP, and Physical Media
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO4-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Below the IP Address · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 18 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Configure VLANs, spanning tree, and Link Aggregation Control Protocol (LACP), examine physical media characteristics, and diagnose silent network faults.
 
-## Learning focus
+## 🧠 Learning focus
 
 - VLAN separation and access-port membership.
 - 802.1Q trunks and VLAN transport between switches.
@@ -17,7 +34,7 @@ Configure VLANs, spanning tree, and Link Aggregation Control Protocol (LACP), ex
 - Physical media characteristics and media budgets.
 - Faults that do not necessarily produce a clear application error, such as VLAN mismatch, blocked ports, incorrect trunk membership, or uneven link utilization.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Draw the switch/link topology and list the VLANs and endpoint port assignments.
 2. Configure access ports and trunks according to the topology.
@@ -38,7 +55,7 @@ Configure VLANs, spanning tree, and Link Aggregation Control Protocol (LACP), ex
 - Physical-media budget or specification notes.
 - Fault diagnosis with before/after verification.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] Access ports carry only their intended VLANs.
 - [ ] Trunks transport the required VLANs.
@@ -48,3 +65,9 @@ Configure VLANs, spanning tree, and Link Aggregation Control Protocol (LACP), ex
 - [ ] The injected fault is diagnosed and verified without unrelated changes.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. The Week 18 topology, switch configuration, link tests, and results have not yet been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 17](../Week 17/README.md) · [All 24 skills](../README.md) · [Week 19 →](../Week 19/README.md) · <strong>25CS2208E</strong></sub>
+</div>

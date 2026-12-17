@@ -1,13 +1,30 @@
-# Week 10 — RTO Estimation and Loss Recovery
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Skill:** RTO Estimation and Loss Recovery
+# Week 10 · RTO Estimation and Loss Recovery
 
-## Objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/VALIDATION_INCOMPLETE-d97706?style=flat-square)](#repository-status)
+
+<sub>Being the Stack · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · VALIDATION INCOMPLETE:** The handout describes RTO and loss-recovery logic, but the namespace/capture steps fail and the expected PCAP is not present.
+
+---
+
+## 🎯 Objective
 
 Study TCP retransmission timeout estimation and recovery from packet loss. The handout outlines an RTT estimator, exponential timeout backoff, duplicate-ACK detection, fast retransmit, and NewReno-style recovery.
 
-## RTO estimator
+## ⏱️ RTO estimator
 
 The submitted Python example maintains smoothed RTT (SRTT), RTT variation (RTTVAR), and the retransmission timeout (RTO). It uses the following parameters:
 
@@ -26,7 +43,7 @@ The example computes the timeout using:
 
 It also doubles the RTO after a timeout, subject to the configured maximum. The handout emphasizes updating RTTVAR using the previous SRTT before updating SRTT.
 
-## Loss-recovery outline
+## 🔄 Loss-recovery outline
 
 The ACK-processing fragment describes:
 
@@ -37,7 +54,7 @@ The ACK-processing fragment describes:
 - Entering and leaving a NewReno-style fast-recovery state based on partial and full ACKs.
 - Retransmitting the first unacknowledged segment and sending data allowed by the congestion window.
 
-## Intended validation
+## 🧪 Intended validation
 
 The handout attempts to collect a TCP trace and count:
 
@@ -48,14 +65,20 @@ The handout attempts to collect a TCP trace and count:
 
 It uses TShark display filters such as `tcp.analysis.retransmission`, `tcp.analysis.fast_retransmission`, `tcp.analysis.spurious_retransmission`, and `tcp.analysis.duplicate_ack`.
 
-## Validation status
+## 🚧 Validation status
 
 The transcript shows the packet-capture command failing because the specified network namespace does not exist, followed by TShark errors because the expected PCAP file was not created. The code fragments also show shell syntax errors from entering Python directly at the shell prompt. Consequently, the handout documents the intended estimator and recovery logic, but this folder does not contain evidence of a completed packet-loss test or interoperability run.
 
-## Files
+## 📁 Files
 
 | File | Description |
 |---|---|
 | [SKILL 10.pdf](./SKILL%2010.pdf) | Handout with RTO estimation, ACK/loss-recovery fragments, and attempted capture analysis |
 
 No standalone Python source, pytest suite, network-emulation script, or PCAP file is stored in this folder.
+
+---
+
+<div align="center">
+  <sub>[← Week 09](../Week 09/README.md) · [All 24 skills](../README.md) · [Week 11 →](../Week 11/README.md) · <strong>25CS2208E</strong></sub>
+</div>

@@ -1,13 +1,30 @@
-# Week 21 — Availability Chain, Cardinality, and Flow Sampling
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO5 — Running What You Built
+# Week 21 · Availability Chain, Cardinality, and Flow Sampling
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO5-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Running What You Built · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 21 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Evaluate end-to-end service availability, examine observability cardinality, and analyze the trade-offs involved in network flow sampling.
 
-## Learning focus
+## 🧠 Learning focus
 
 ### Availability chain
 
@@ -28,7 +45,7 @@ Evaluate end-to-end service availability, examine observability cardinality, and
 - Compare visibility, data volume, and the probability of missing short-lived or low-volume traffic.
 - Explain the trade-offs between full collection and sampled flow data.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Draw the end-to-end service dependency chain and identify each component's availability source.
 2. Calculate the end-to-end availability using the formula/assumptions specified by the task. State whether components are treated as independent and whether redundancy is included.
@@ -46,7 +63,7 @@ Evaluate end-to-end service availability, examine observability cardinality, and
 - Flow-sampling configuration and record counts.
 - Comparison of visibility, data volume, and limitations.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] Availability calculations state their assumptions.
 - [ ] The end-to-end chain includes all relevant dependencies.
@@ -55,3 +72,9 @@ Evaluate end-to-end service availability, examine observability cardinality, and
 - [ ] The analysis states what the sampling method can miss.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. No Week 21 availability data, telemetry, flow records, or calculations have been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 20](../Week 20/README.md) · [All 24 skills](../README.md) · [Week 22 →](../Week 22/README.md) · <strong>25CS2208E</strong></sub>
+</div>

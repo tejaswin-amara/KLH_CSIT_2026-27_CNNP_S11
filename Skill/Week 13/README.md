@@ -1,13 +1,30 @@
-# Week 13 — Prefix Explorer, Address Planning, and Route Summarization
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO3 — Addressing, Routing, and Internetworking
+# Week 13 · Prefix Explorer, Address Planning, and Route Summarization
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO3-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Addressing, Routing & Internetworking · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 13 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Design an efficient and scalable IP addressing scheme using subnetting, prefix allocation, and route summarization.
 
-## Learning focus
+## 🧠 Learning focus
 
 - IPv4 prefix notation and subnet arithmetic.
 - Network address, usable host range, and broadcast address.
@@ -20,7 +37,7 @@ Design an efficient and scalable IP addressing scheme using subnetting, prefix a
 
 The course handout's broader CO3 design context calls for an address plan that can accommodate 60% growth. Apply that requirement when it is part of the instructor's task.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. List each network segment, its current host requirement, and any reserved infrastructure addresses.
 2. Apply the stated growth allowance before choosing prefix lengths.
@@ -30,7 +47,7 @@ The course handout's broader CO3 design context calls for an address plan that c
 6. Verify that each summary covers the intended networks and does not unintentionally include unrelated address space.
 7. Validate the plan using a subnet calculator or a small script, then check representative routes in a routing table.
 
-## Address-plan table
+## 🗺️ Address-plan table
 
 Use a table like this for the submitted design:
 
@@ -40,7 +57,7 @@ Use a table like this for the submitted design:
 
 Do not fill this table with assumed network requirements; use the topology and host counts in the assigned task.
 
-## Expected evidence to add
+## 📁 Expected evidence to add
 
 - Assigned topology and host requirements.
 - Subnet/VLSM calculation sheet or script.
@@ -48,7 +65,7 @@ Do not fill this table with assumed network requirements; use the topology and h
 - Route-summary table showing component prefixes and aggregate.
 - Validation output demonstrating no overlaps and correct route coverage.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] All subnets meet their host requirements.
 - [ ] The growth allowance is included where required.
@@ -58,3 +75,9 @@ Do not fill this table with assumed network requirements; use the topology and h
 - [ ] IPv6 is included if required by the assigned topology.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. The Week 13 topology, address requirements, calculations, and lab evidence have not yet been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 12](../Week 12/README.md) · [All 24 skills](../README.md) · [Week 14 →](../Week 14/README.md) · <strong>25CS2208E</strong></sub>
+</div>

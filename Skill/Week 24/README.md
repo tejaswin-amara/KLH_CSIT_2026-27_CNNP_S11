@@ -1,13 +1,30 @@
-# Week 24 — Queue Disciplines, Multicast, and PTP
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO6 — Predictability: Real-Time, Multicast, and QoS
+# Week 24 · Queue Disciplines, Multicast, and PTP
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO6-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Predictability · Real-Time, Multicast & QoS · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 24 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Configure and compare queue disciplines, implement multicast communication, examine Precision Time Protocol (PTP) synchronization, and rehearse the real-time performance validation gate.
 
-## Learning focus
+## 🧠 Learning focus
 
 ### Queue disciplines and QoS
 
@@ -31,7 +48,7 @@ Configure and compare queue disciplines, implement multicast communication, exam
 - Clock accuracy and synchronization behavior.
 - Why accurate time matters for coordinated real-time systems and measurements.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Define the real-time traffic classes and performance targets supplied by the instructor.
 2. Configure the required queue disciplines and QoS markings.
@@ -42,7 +59,7 @@ Configure and compare queue disciplines, implement multicast communication, exam
 7. Build an end-to-end delay and jitter budget, naming each measured path component.
 8. Run the real-time performance gate under sustained contention and compare p50/p99 results with the assigned targets.
 
-## Real-time validation gate
+## 🏁 Real-time validation gate
 
 The course handout describes the final performance evaluation in terms of p50/p99 distributions under sustained contention, with every path component named, measured, and totalled. Record the actual target values from the assigned task; do not substitute arbitrary thresholds.
 
@@ -54,7 +71,7 @@ The course handout describes the final performance evaluation in terms of p50/p9
 | End-to-end latency | Component budget and p50/p99 measurements |
 | Sustained contention | Workload description and repeatable test output |
 
-## Expected evidence to add
+## 📁 Expected evidence to add
 
 - Queue discipline and QoS configuration.
 - Traffic-class and marking policy.
@@ -63,7 +80,7 @@ The course handout describes the final performance evaluation in terms of p50/p9
 - End-to-end delay/jitter budget.
 - Final p50/p99 performance report under sustained contention.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] Queue disciplines are compared under the same offered workload.
 - [ ] Policing and shaping are distinguished.
@@ -73,3 +90,9 @@ The course handout describes the final performance evaluation in terms of p50/p9
 - [ ] Final p50/p99 values are compared against the assigned performance targets.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. No Week 24 queue, multicast, PTP, or real-time validation evidence has been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 23](../Week%2023/README.md) · [All 24 skills](../README.md) · <strong>25CS2208E</strong></sub>
+</div>

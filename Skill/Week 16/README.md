@@ -1,13 +1,30 @@
-# Week 16 — Convergence Budget, NAT, and Overlay MTU
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO3 — Addressing, Routing, and Internetworking
+# Week 16 · Convergence Budget, NAT, and Overlay MTU
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO3-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Addressing, Routing & Internetworking · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 16 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Measure routing convergence time, configure Network Address Translation (NAT), analyze overlay MTU constraints, and diagnose faults that can produce similar connectivity symptoms.
 
-## Learning focus
+## 🧠 Learning focus
 
 - Routing convergence after a link or next-hop failure.
 - Route selection and failover behavior.
@@ -19,7 +36,7 @@ Measure routing convergence time, configure Network Address Translation (NAT), a
 
 The broader CO3 course context includes OSPF convergence and a dual-uplink design without traffic black-holing. The handout's stated design target is OSPF convergence within five seconds; treat that as a course target where it applies to the assigned topology, not as a result already achieved here.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Document the underlay and overlay topology, interfaces, prefixes, and expected routes.
 2. Record the stable routing table and baseline reachability.
@@ -31,7 +48,7 @@ The broader CO3 course context includes OSPF convergence and a dual-uplink desig
 8. Compare symptoms from an MTU issue with symptoms caused by route, NAT, or filtering errors.
 9. Restore the baseline and verify the second path does not black-hole traffic.
 
-## Measurements to record
+## 📊 Measurements to record
 
 - Failure injection and restoration timestamps.
 - Route convergence and traffic-loss interval.
@@ -40,7 +57,7 @@ The broader CO3 course context includes OSPF convergence and a dual-uplink desig
 - Successful and failing packet sizes.
 - Packet captures and relevant routing/firewall counters.
 
-## Expected evidence to add
+## 📁 Expected evidence to add
 
 - Topology and routing/NAT configuration.
 - Before/after route snapshots.
@@ -48,7 +65,7 @@ The broader CO3 course context includes OSPF convergence and a dual-uplink desig
 - MTU calculation and boundary-test output.
 - Packet captures and fault-isolation notes.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] Convergence time is measured from a defined event to a defined recovery condition.
 - [ ] Traffic continues over the intended alternate path.
@@ -57,3 +74,9 @@ The broader CO3 course context includes OSPF convergence and a dual-uplink desig
 - [ ] Similar connectivity symptoms are distinguished by evidence.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. The Week 16 topology, NAT rules, overlay configuration, fault scenarios, and measurements have not yet been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 15](../Week 15/README.md) · [All 24 skills](../README.md) · [Week 17 →](../Week 17/README.md) · <strong>25CS2208E</strong></sub>
+</div>

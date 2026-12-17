@@ -1,9 +1,26 @@
-# Week 08 — Level-Triggered and Edge-Triggered I/O, and Backpressure
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Skill:** Level-Triggered and Edge-Triggered I/O, and Backpressure
+# Week 08 · Level-Triggered and Edge-Triggered I/O, and Backpressure
 
-## Objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO2-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/VALIDATION_INCOMPLETE-d97706?style=flat-square)](#repository-status)
+
+<sub>Being the Stack · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · VALIDATION INCOMPLETE:** The handout contains implementation fragments and diagnostic attempts, but the server executable is missing and a successful build/test run is not evidenced.
+
+---
+
+## 🎯 Objective
 
 Understand the difference between level-triggered (LT) and edge-triggered (ET) readiness notification with Linux epoll. Examine non-blocking sockets, correct event draining, and backpressure so a slow consumer does not cause unbounded queued output or stalled connections.
 
@@ -19,11 +36,11 @@ Understand the difference between level-triggered (LT) and edge-triggered (ET) r
 
 The handout uses a high watermark of 256 KiB and a low watermark of 64 KiB as an example. When pending output crosses the high watermark, input is paused; input is resumed after the pending output falls below the low watermark.
 
-## Validation status
+## 🚧 Validation status
 
 The PDF contains implementation snippets and diagnostic commands, but the execution transcript does not show a successful server build or test run. It records attempts to launch `./server` that fail because the executable is missing, and the subsequent process/FD inspection finds no server process. Therefore, the LT/ET and backpressure logic is documented as the intended implementation approach, not as a verified working server in this repository.
 
-## Diagnostic approach
+## 🔎 Diagnostic approach
 
 1. Build and run the server binary before invoking client tests.
 2. Compare LT and ET behavior with non-blocking sockets.
@@ -32,10 +49,16 @@ The PDF contains implementation snippets and diagnostic commands, but the execut
 5. Inspect epoll_wait/epoll_ctl, read/write, and accept calls with strace.
 6. Inspect socket queues with ss and open descriptors under /proc for stalled reads or leaks.
 
-## Files
+## 📁 Files
 
 | File | Description |
 |---|---|
 | [SKILL 8.pdf](./SKILL%208.pdf) | Handout, code fragments, failure reproduction, and diagnostic transcript |
 
 No source file, compiled server executable, test harness, or packet capture is stored in this folder.
+
+---
+
+<div align="center">
+  <sub>[← Week 07](../Week 07/README.md) · [All 24 skills](../README.md) · [Week 09 →](../Week 09/README.md) · <strong>25CS2208E</strong></sub>
+</div>

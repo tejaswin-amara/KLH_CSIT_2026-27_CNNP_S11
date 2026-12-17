@@ -1,13 +1,30 @@
-# Week 15 — Longest-Prefix Matching, Shortest-Path First (SPF), and Count-to-Infinity
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO3 — Addressing, Routing, and Internetworking
+# Week 15 · Longest-Prefix Matching, Shortest-Path First (SPF), and Count-to-Infinity
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO3-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Addressing, Routing & Internetworking · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 15 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Examine longest-prefix matching, analyze shortest-path routing, and demonstrate the count-to-infinity problem in distance-vector routing.
 
-## Learning focus
+## 🧠 Learning focus
 
 ### Longest-prefix matching
 
@@ -27,7 +44,7 @@ Examine longest-prefix matching, analyze shortest-path routing, and demonstrate 
 - Track successive metric updates as routers learn stale information from one another.
 - Examine loop-mitigation techniques covered by the course, such as split horizon, route poisoning, and hold-down behavior.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Create a small topology with multiple possible routes to a destination.
 2. Populate a routing table with overlapping prefixes and verify which route wins for selected destination addresses.
@@ -37,7 +54,7 @@ Examine longest-prefix matching, analyze shortest-path routing, and demonstrate 
 6. Record how the metric evolves and how the routing loop is eventually resolved or suppressed.
 7. Apply the mitigation mechanisms specified by the task and repeat the failure scenario.
 
-## Expected evidence to add
+## 📁 Expected evidence to add
 
 - Topology diagram and link metrics.
 - Routing-table snapshots before and after a route change.
@@ -46,7 +63,7 @@ Examine longest-prefix matching, analyze shortest-path routing, and demonstrate 
 - Distance-vector update log showing count-to-infinity behavior.
 - Comparison with the applied loop-prevention mechanisms.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] Overlapping prefixes select the most-specific matching route.
 - [ ] SPF costs and next hops match the documented topology.
@@ -55,3 +72,9 @@ Examine longest-prefix matching, analyze shortest-path routing, and demonstrate 
 - [ ] Mitigation behavior is compared using the same failure scenario.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. No Week 15 topology, routing configuration, simulation, or output has been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 14](../Week 14/README.md) · [All 24 skills](../README.md) · [Week 16 →](../Week 16/README.md) · <strong>25CS2208E</strong></sub>
+</div>

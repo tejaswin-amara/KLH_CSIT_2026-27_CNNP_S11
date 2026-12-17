@@ -1,13 +1,30 @@
-# Week 19 — RF Link Budget, MCS Ladder, and CSMA Airtime Analysis
+<div align="center">
 
-**Course:** Computer Networks and Network Programming (25CS2208E)  
-**Course outcome:** CO4 — Below the IP Address
+# Week 19 · RF Link Budget, MCS Ladder, and CSMA Airtime Analysis
 
-## Syllabus objective
+[![Course](https://img.shields.io/badge/COURSE-25CS2208E-08872b?style=flat-square)](../../README.md)
+[![Outcome](https://img.shields.io/badge/OUTCOME-CO4-0377ff?style=flat-square)](../README.md)
+[![Status](https://img.shields.io/badge/STATUS-PREPARATION%20SCAFFOLD-8534f3?style=flat-square)](#repository-status)
+
+<sub>Below the IP Address · 2026–2027 Even Semester</sub>
+
+[All 24 skills](../README.md) · [Course overview](../../README.md)
+
+</div>
+
+---
+
+<a id="repository-status"></a>
+> [!NOTE]
+> **Repository status · Preparation scaffold:** This page is based on the course handout's skill objective. No Week 19 handout, implementation, configuration, capture, or measured result has been added to this folder yet.
+
+---
+
+## 🎯 Syllabus objective
 
 Calculate wireless RF link budgets, examine Modulation and Coding Scheme (MCS) rates, and analyze channel access and airtime utilization.
 
-## Learning focus
+## 🧠 Learning focus
 
 ### RF link budget
 
@@ -25,7 +42,7 @@ Calculate wireless RF link budgets, examine Modulation and Coding Scheme (MCS) r
 - CSMA/CA channel contention and airtime consumption.
 - Retransmissions, contention, and the hidden-node problem.
 
-## Suggested lab workflow
+## ⚙️ Suggested lab workflow
 
 1. Record the frequency band, channel, transmit power, antenna gains, cable losses, and distance used by the assigned task.
 2. Calculate expected received power and link margin using the specified path-loss method.
@@ -35,7 +52,7 @@ Calculate wireless RF link budgets, examine Modulation and Coding Scheme (MCS) r
 6. Compare PHY rate, retransmissions, airtime, and application goodput.
 7. Investigate hidden-node or contention behavior where the lab topology supports it.
 
-## Measurements to record
+## 📊 Measurements to record
 
 | Measurement | Purpose |
 |---|---|
@@ -46,7 +63,7 @@ Calculate wireless RF link budgets, examine Modulation and Coding Scheme (MCS) r
 | MCS/PHY rate | Records the selected transmission mode |
 | Airtime, retries, goodput | Shows channel-access efficiency |
 
-## Expected evidence to add
+## 📁 Expected evidence to add
 
 - RF link-budget calculation sheet.
 - Topology or site-layout sketch.
@@ -55,7 +72,7 @@ Calculate wireless RF link budgets, examine Modulation and Coding Scheme (MCS) r
 - Airtime and retry measurements.
 - Analysis of contention or hidden-node behavior.
 
-## Validation checklist
+## ✅ Validation checklist
 
 - [ ] All link-budget quantities use consistent units.
 - [ ] Antenna and cable losses are included.
@@ -64,3 +81,9 @@ Calculate wireless RF link budgets, examine Modulation and Coding Scheme (MCS) r
 - [ ] Airtime is distinguished from raw PHY rate and application goodput.
 
 > **Repository status:** This folder is a syllabus-based README scaffold. No Week 19 RF measurements, calculations, wireless captures, or results have been uploaded.
+
+---
+
+<div align="center">
+  <sub>[← Week 18](../Week 18/README.md) · [All 24 skills](../README.md) · [Week 20 →](../Week 20/README.md) · <strong>25CS2208E</strong></sub>
+</div>
